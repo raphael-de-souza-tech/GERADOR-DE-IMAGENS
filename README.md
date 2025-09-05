@@ -38,10 +38,14 @@
 </div>
 </div>
 <div align="center">
-<h5> <i> Não importa quão estreito é o portão,<br>
-Não importa o tamanho do castigo.<br>
-Eu sou o dono do meu destino.<br>
-Eu sou o capitão da minha alma.
+<h5> <i> Por ser estreita a senda - eu não declino,<br>
+Nem por pesada a mão que o mundo espalma;<br>
+Eu sou dono e senhor de meu destino;<br>
+Eu sou o comandante de minha alma.
 .
 <strong>William Ernest Henley</strong> </i> </h5>
 <!-- --- -->
+
+
+
+
